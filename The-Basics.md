@@ -50,5 +50,50 @@ stream.get(y,x) is a method that returns an array of doubles in blue, green, red
 
 These values are the amount of each color in the pixel and return a double from 0.0 to 255.0. I divided each value by 255.0 to get a percentage to make it a little bit easier. Now in this example, it checks if the green value is more than 0.3 % of 255 and the blue is less than half of 255. This pixel will be categorized as green and added to a counter. 
 
-Two more of these for loops for each tape square and compare each counter to see which one the 
+Two more of these for loops for each tape square and compare each counter to see where the TSE is. This principal should be able to be applied in any game.
 
+However, the whole process is very slow and repetitive and I don't recommend using it.
+
+Now that the pipeline is programmed, we can set up the webcam and run the image processing.
+
+Create a new java class that you will put your autonomous in.
+
+
+    public class RunCamera extends LinearOpMode {
+ 
+ 
+    @Override
+    public void runOpMode() throws InterruptedException {
+ 
+        OpenCvWebcam webcam;
+ 
+        int cameraMonitorViewId = hardwareMap.appContext.getResources().getIdentifier("cameraMonitorViewId", "id", hardwareMap.appContext.getPackageName());
+        webcam = OpenCvCameraFactory.getInstance().createWebcam(hardwareMap.get(WebcamName.class, "NAMEOFWEBCAMHERE"), cameraMonitorViewId);
+        //OpenCV Pipeline
+ 
+        ConceptCV myPipeline = new ConceptCV();
+        webcam.setPipeline(myPipeline);
+ 
+        OpenCvWebcam finalWebcam = webcam;
+        finalWebcam.openCameraDeviceAsync(new OpenCvCamera.AsyncCameraOpenListener() {
+            @Override
+            public void onOpened() {
+                finalWebcam.startStreaming(1920 ,1080, OpenCvCameraRotation.UPRIGHT);
+                telemetry.addData("Initialization passed ", 1);
+                telemetry.update();
+            }
+ 
+            @Override
+            public void onError(int errorCode) {
+                telemetry.addData("Init Failed ", errorCode);
+                telemetry.update();
+ 
+            }
+ 
+ 
+ 
+        });
+
+Take a look at both the computer vision files in the basics directory for full source code. This code above will open a camera, but not actually get values from the pipeline. For that, you need to declare methods in your pipeline to return values and call those methods in the other class, take a look at the code if you are confused.
+
+That is pretty much it for basic computer vision
