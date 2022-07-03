@@ -34,6 +34,9 @@ Now complete a gradle sync:
 
 ![image](https://user-images.githubusercontent.com/92613406/177047632-af0ed957-debb-434e-b04b-fd29e87f13c0.png)
 
+Now that the dev environment is set up, you need to connect your computer via USB to the rev control hub. Go to the files of the control hub and navigate to the FIRST folder. 
+[libOpenCvAndroid453.so](https://github.com/OpenFTC/OpenCV-Repackaged/blob/master/doc/native_libs/armeabi-v7a/libOpenCvAndroid453.so) Download this and drop this library into the FIRST folder of the control hub.
+
 That's it, you are now ready to code with openCV
 
 To learn openCV for java I would definitely recommend downloading the openCV library on eclipse because it allows you to experiment and compile code a lot faster. 
