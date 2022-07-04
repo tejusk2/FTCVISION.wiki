@@ -21,7 +21,7 @@ Now if you refer to the code above, we convert the color space to HSV. I chose t
 
 ![image](https://user-images.githubusercontent.com/92613406/177059697-64368fe9-6cb7-4be0-af38-da0cb3d99efe.png)
 
-I got the upper and lower boundaries by playing around in my eclipse testing space, but there should be a tool on this repo's site that helps with this. You can't just use google's color picker because it is much different than the values OpenCV uses, but if you want to try and translate them you can. I didn't have much luck doing that.
+I got the upper and lower boundaries by playing around in my eclipse testing space, but there should be a tool on this repo's site that helps with this. You can't just use google's color picker because it is much different than the values OpenCV uses.
 
 UPDATED: GO TO THE GITHUB PAGE: [page](https://tejusk2.github.io/FTCVSION/) to find ideal hsv range. 
 
