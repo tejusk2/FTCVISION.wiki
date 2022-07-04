@@ -23,6 +23,8 @@ Now if you refer to the code above, we convert the color space to HSV. I chose t
 
 I got the upper and lower boundaries by playing around in my eclipse testing space, but there should be a tool on this repo's site that helps with this. You can't just use google's color picker because it is much different than the values OpenCV uses, but if you want to try and translate them you can. I didn't have much luck doing that.
 
+UPDATED: GO TO THE GITHUB PAGE: [page](https://tejusk2.github.io/FTCVSION/) to find ideal hsv range. 
+
 ![image](https://user-images.githubusercontent.com/92613406/177059819-b5bf6409-f11d-4393-8ca9-4d35aff04001.png)
 
 The inRange function is used to exclude all colors not in the range we set. What it does is it makes everything within the range white and everything else black. That is why it is important to choose a slightly specific range, otherwise everything will be white. 
