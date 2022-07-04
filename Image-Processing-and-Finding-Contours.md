@@ -25,6 +25,13 @@ I got the upper and lower boundaries by playing around in my eclipse testing spa
 
 UPDATED: GO TO THE GITHUB PAGE: [page](https://tejusk2.github.io/FTCVSION/) to find ideal hsv range. 
 
+https://user-images.githubusercontent.com/92613406/177196381-f1b65a7f-2403-4fb7-9cac-46c8bfbaa9fe.mp4
+
+How it works^^^
+
+Load green range is the rage that worked for my team this year
+
+
 ![image](https://user-images.githubusercontent.com/92613406/177059819-b5bf6409-f11d-4393-8ca9-4d35aff04001.png)
 
 The inRange function is used to exclude all colors not in the range we set. What it does is it makes everything within the range white and everything else black. That is why it is important to choose a slightly specific range, otherwise everything will be white. 
