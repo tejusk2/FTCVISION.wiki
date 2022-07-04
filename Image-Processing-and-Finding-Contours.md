@@ -25,7 +25,8 @@ I got the upper and lower boundaries by playing around in my eclipse testing spa
 
 UPDATED: GO TO THE GITHUB PAGE: [page](https://tejusk2.github.io/FTCVSION/) to find ideal hsv range. 
 
-https://user-images.githubusercontent.com/92613406/177196381-f1b65a7f-2403-4fb7-9cac-46c8bfbaa9fe.mp4
+![hsveditor](https://user-images.githubusercontent.com/92613406/177196721-69e2862f-a3fb-4faa-95cb-fb0701e78785.gif)
+
 
 How it works^^^
 
