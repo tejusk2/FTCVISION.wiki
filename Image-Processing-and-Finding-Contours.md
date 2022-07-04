@@ -25,7 +25,7 @@ I got the upper and lower boundaries by playing around in my eclipse testing spa
 
 ![image](https://user-images.githubusercontent.com/92613406/177059819-b5bf6409-f11d-4393-8ca9-4d35aff04001.png)
 
-The inRange function is used to exclude all colors not in the range we set. The next lines are morphological image processors that enhance features within an image, I use them to remove noise. Then I apply a blur effect to spread out the pixel values and make it easier for my program to recognize.
+The inRange function is used to exclude all colors not in the range we set. What it does is it makes everything within the range white and everything else black. That is why it is important to choose a slightly specific range, otherwise everything will be white. The next lines are morphological image processors that enhance features within an image, I use them to remove noise. Then I apply a blur effect to spread out the pixel values and make it easier for my program to recognize.
 
 ![image](https://user-images.githubusercontent.com/92613406/177059943-7f5ee73e-c751-455a-8a51-a684ea40d0c3.png)
 
