@@ -23,14 +23,14 @@ Now if you refer to the code above, we convert the color space to HSV. I chose t
 
 I got the upper and lower boundaries by playing around in my eclipse testing space, but there should be a tool on this repo's site that helps with this. You can't just use google's color picker because it is much different than the values OpenCV uses.
 
-UPDATED: GO TO THE GITHUB PAGE: [page](https://tejusk2.github.io/FTCVSION/) to find ideal hsv range. 
+UPDATED: GO TO THE GITHUB PAGE: [page](https://tejusk2.github.io/FTCVISION/) to find ideal hsv range. 
 
 ![hsveditor](https://user-images.githubusercontent.com/92613406/177196721-69e2862f-a3fb-4faa-95cb-fb0701e78785.gif)
 
 
 How it works^^^
 
-Load green range is the rage that worked for my team this year
+Load green range is the range that worked for my team this year
 
 
 ![image](https://user-images.githubusercontent.com/92613406/177059819-b5bf6409-f11d-4393-8ca9-4d35aff04001.png)
