@@ -15,7 +15,7 @@ go to the teamcode gradle
 Add this dependency at the very bottom
 
 dependencies {
-    implementation 'org.openftc:easyopencv:1.5.1'
+    implementation 'org.openftc:easyopencv:1.5.2'
 }
 
 Now go to build.common.gradle
